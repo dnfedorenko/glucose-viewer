@@ -6,7 +6,7 @@
 
 ## Как открыть показания
 
-1. Откройте на GitHub [glucose-viewer-v1.0.0-offline.html](glucose-viewer-v1.0.0-offline.html), нажмите **Download raw file** и сохраните файл `.html` на устройстве. [Инструкция GitHub по скачиванию файла](https://docs.github.com/en/repositories/working-with-files/using-files/downloading-files-from-github)
+1. Скачайте [офлайн-версию HTML](https://github.com/dnfedorenko/glucose-viewer/releases/download/v1.0.0/glucose-viewer-v1.0.0-offline.html) и сохраните её на устройстве. Файл также доступен в разделе **Assets** на [странице релиза v1.0.0](https://github.com/dnfedorenko/glucose-viewer/releases/tag/v1.0.0).
 2. Откройте скачанный файл на своём устройстве.
    - **Windows, macOS или Linux.** Используйте актуальный Chrome, Edge или Firefox либо Safari на macOS. Перетащите файл во вкладку браузера или выберите **Open File**.
    - **Android.** Откройте файл из **Загрузок** и выберите Chrome, Edge, Firefox или Samsung Internet, если Android их предлагает. Если файловый менеджер показывает только предпросмотр, откройте HTTPS-версию приложения, например на GitHub Pages.

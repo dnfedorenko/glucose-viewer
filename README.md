@@ -6,7 +6,7 @@ Open a LibreView CSV to explore your glucose readings on an interactive chart an
 
 ## Open your readings
 
-1. Open [glucose-viewer-v1.0.0-offline.html](glucose-viewer-v1.0.0-offline.html) on GitHub and click **Download raw file**. Save the `.html` file to your device. [GitHub download instructions](https://docs.github.com/en/repositories/working-with-files/using-files/downloading-files-from-github)
+1. Download [the offline HTML file](https://github.com/dnfedorenko/glucose-viewer/releases/download/v1.0.0/glucose-viewer-v1.0.0-offline.html) and save it to your device. You can also find it under **Assets** on the [v1.0.0 release page](https://github.com/dnfedorenko/glucose-viewer/releases/tag/v1.0.0).
 2. Open the downloaded file on your device.
    - **Windows, macOS or Linux:** use a current version of Chrome, Edge or Firefox, or Safari on macOS. Drag the file into a browser tab or use the browser’s **Open File** command.
    - **Android:** open the file from **Downloads** and choose Chrome, Edge, Firefox or Samsung Internet if Android offers it. If the file manager only shows a preview, use an HTTPS copy of the viewer, such as a GitHub Pages deployment.
